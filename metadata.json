@@ -1,0 +1,5 @@
+{
+  "name": "Render-to-Reality AI Converter",
+  "description": "An AI-powered application that transforms 3D renders into photorealistic photographs using Google's 'gemini-2.5-flash-image-preview' model. Users can specify placement and lighting conditions to remove the CGI feel.",
+  "requestFramePermissions": []
+}
